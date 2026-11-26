@@ -1,0 +1,6 @@
+{
+  "name": "TheAnikHasanofficial.com — The Rail",
+  "description": "An interactive luxury fashion boutique hero featuring a curving brass garment rail, side-to-front garment inspection, quick-view sizing, and slide-over shopping cart.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
